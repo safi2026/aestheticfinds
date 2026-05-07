@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aesthetic Home Finds | Curated Amazon Home Décor</title>
+    <meta
+      name="description"
+      content="Hand-picked aesthetic home décor finds from Amazon. Bedroom, desk, living room, kitchen and bathroom picks that make every corner beautiful."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <!-- TOP HEADER BAR -->
+    <div class="top-bar">
+      <span class="top-bar-left"
+        >✦ Free to browse &nbsp;·&nbsp; New finds added weekly</span
+      >
+      <div class="top-bar-right">
+        <a
+          href="https://www.pinterest.com/amaina0338/"
+          target="_blank"
+          rel="noopener"
+          >📌 Pinterest</a
+        >
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <!-- STICKY NAV -->
+    <nav>
+      <a href="#" class="logo">Aesthetic Home Finds</a>
+      <button
+        class="nav-toggle"
+        onclick="document.querySelector('nav ul').classList.toggle('open')"
+        aria-label="Menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#picks">Picks</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero-label">Curated Home Décor Finds</p>
+      <h1>Aesthetic<br /><em>Home Finds</em></h1>
+      <p class="hero-tagline">
+        Curated home finds that make every corner beautiful — sourced from
+        Amazon, chosen with intention.
+      </p>
+      <div class="hero-cta"><a href="#picks">Explore the Picks</a></div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- CATEGORIES STRIP  -->
+    <div class="categories-strip">
+      <div class="cat-item" onclick="filterAndScroll('bedroom')">
+        <div class="cat-icon">🛏️</div>
+        <div class="cat-name">Bedroom</div>
+      </div>
+      <div class="cat-item" onclick="filterAndScroll('desk')">
+        <div class="cat-icon">💻</div>
+        <div class="cat-name">Desk & Study</div>
+      </div>
+      <div class="cat-item" onclick="filterAndScroll('living')">
+        <div class="cat-icon">🛋️</div>
+        <div class="cat-name">Living Room</div>
+      </div>
+      <div class="cat-item" onclick="filterAndScroll('kitchen')">
+        <div class="cat-icon">🍽️</div>
+        <div class="cat-name">Kitchen</div>
+      </div>
+      <div class="cat-item" onclick="filterAndScroll('bathroom')">
+        <div class="cat-icon">🛁</div>
+        <div class="cat-name">Bathroom</div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-text">
+        <p class="section-label">About This Space</p>
+        <h2 class="section-title">
+          Beautiful spaces,<br />thoughtfully found.
+        </h2>
+        <p>
+          I'm a home décor enthusiast who believes your space should feel like
+          <em>you</em> — curated, calm, and intentional. Every product on this
+          site is hand-picked for aesthetics, quality, and value.
+        </p>
+        <p style="margin-top: 0.9rem">
+          I search Amazon so you don't have to. From bedroom glow-ups to study
+          setups and living room refreshes — this is your shortcut to a home you
+          genuinely love.
+        </p>
+      </div>
+      <div class="stat-row">
+        <div class="stat-box">
+          <div class="stat-num">150+</div>
+          <div class="stat-lbl">Curated Picks</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">5</div>
+          <div class="stat-lbl">Room Categories</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">$10</div>
+          <div class="stat-lbl">Picks Start From</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">✦</div>
+          <div class="stat-lbl">Amazon Verified</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="picks">
+      <div class="products-header">
+        <div>
+          <p class="section-label">Hand-Picked Finds</p>
+          <h2 class="section-title">Top Picks Right Now</h2>
+        </div>
+        <div class="category-tabs">
+          <button class="tab active" onclick="filterProducts('all', this)">
+            All
+          </button>
+          <button class="tab" onclick="filterProducts('bedroom', this)">
+            Bedroom
+          </button>
+          <button class="tab" onclick="filterProducts('desk', this)">
+            Desk
+          </button>
+          <button class="tab" onclick="filterProducts('living', this)">
+            Living Room
+          </button>
+          <button class="tab" onclick="filterProducts('kitchen', this)">
+            Kitchen
+          </button>
+          <button class="tab" onclick="filterProducts('bathroom', this)">
+            Bathroom
+          </button>
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- BEDROOM × 3 -->
+        <div class="product-card" data-cat="bedroom">
+          <div class="product-img" style="background: #3d5c50">
+            <span class="icon">🌅</span><span class="price-tag">$15–$35</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Bedroom</p>
+            <h3 class="product-name">Sunset Projection Lamp</h3>
+            <p class="product-desc">
+              Golden-hour vibes on demand. Casts warm amber and pink tones
+              across your walls — perfect for winding down or setting a mood.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=sunset+projection+lamp+bedroom"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="bedroom">
+          <div class="product-img" style="background: #2d4a3e">
+            <span class="icon">🍄</span><span class="price-tag">$18–$40</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Bedroom</p>
+            <h3 class="product-name">Mushroom Table Lamp</h3>
+            <p class="product-desc">
+              Cottagecore at its finest. Warm, diffused glow that makes any
+              nightstand look intentionally curated. Under $40 on Amazon.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=mushroom+table+lamp+aesthetic"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="bedroom">
+          <div class="product-img" style="background: #556b5f">
+            <span class="icon">🌙</span><span class="price-tag">$18–$40</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Bedroom</p>
+            <h3 class="product-name">3D Moon Lamp</h3>
+            <p class="product-desc">
+              Looks like an actual moon floating on your nightstand. Tap to
+              switch between warm, cool, or colour-changing modes.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=3D+moon+lamp+LED+night+light"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <!-- DESK × 3 -->
+        <div class="product-card" data-cat="desk">
+          <div class="product-img" style="background: #3d5c50">
+            <span class="icon">💡</span><span class="price-tag">$25–$50</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Desk & Study</p>
+            <h3 class="product-name">Aesthetic LED Desk Lamp</h3>
+            <p class="product-desc">
+              Touch dimmer, warm and cool light modes, ultra-slim design. Looks
+              far more expensive than it is — a genuine desk upgrade.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=aesthetic+LED+desk+lamp+touch+dimmer"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="desk">
+          <div class="product-img" style="background: #2d4a3e">
+            <span class="icon">💻</span><span class="price-tag">$20–$40</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Desk & Study</p>
+            <h3 class="product-name">Wooden Monitor Riser</h3>
+            <p class="product-desc">
+              Elevates your screen to eye level with hidden storage underneath.
+              The single easiest way to make your desk look intentional.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=wooden+monitor+riser+stand+desk"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="desk">
+          <div class="product-img" style="background: #4a6a5c">
+            <span class="icon">🖊️</span><span class="price-tag">$12–$25</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Desk & Study</p>
+            <h3 class="product-name">Ceramic Pen Holder</h3>
+            <p class="product-desc">
+              A minimalist ceramic pen holder that makes your desk look curated
+              rather than cluttered. Works with any colour palette.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=ceramic+pen+holder+minimalist+desk"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <!-- LIVING ROOM × 3 -->
+        <div class="product-card" data-cat="living">
+          <div class="product-img" style="background: #3d5c50">
+            <span class="icon">🌾</span><span class="price-tag">$15–$35</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Living Room</p>
+            <h3 class="product-name">Faux Pampas Grass</h3>
+            <p class="product-desc">
+              Zero maintenance, 100% aesthetic. Looks completely real in a vase
+              and instantly gives any corner a boho, elevated feel.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=faux+pampas+grass+decor+vase"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="living">
+          <div class="product-img" style="background: #2d4a3e">
+            <span class="icon">🧶</span><span class="price-tag">$25–$50</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Living Room</p>
+            <h3 class="product-name">Chunky Knit Throw Blanket</h3>
+            <p class="product-desc">
+              Drapes beautifully over any sofa and makes the whole room feel
+              cosier. Available in neutral tones that match any aesthetic.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=chunky+knit+throw+blanket+aesthetic"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="living">
+          <div class="product-img" style="background: #556b5f">
+            <span class="icon">🖼️</span><span class="price-tag">$25–$55</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Living Room</p>
+            <h3 class="product-name">Large Woven Wall Art</h3>
+            <p class="product-desc">
+              Fills a blank wall instantly with natural fibres and boho texture.
+              Looks like a boutique find, ships straight from Amazon.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=large+woven+wall+art+living+room"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <!-- KITCHEN × 3 -->
+        <div class="product-card" data-cat="kitchen">
+          <div class="product-img" style="background: #3d5c50">
+            <span class="icon">🌿</span><span class="price-tag">$18–$35</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Kitchen</p>
+            <h3 class="product-name">Aesthetic Spice Rack Organizer</h3>
+            <p class="product-desc">
+              Makes your countertop look clean and intentional. One of the
+              fastest kitchen transformations you can make for under $25.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=aesthetic+spice+rack+organizer+countertop"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="kitchen">
+          <div class="product-img" style="background: #4a6a5c">
+            <span class="icon">💧</span><span class="price-tag">$15–$28</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Kitchen</p>
+            <h3 class="product-name">Aesthetic Glass Water Bottle</h3>
+            <p class="product-desc">
+              Stay hydrated in style. A beautiful glass bottle that looks just
+              as good on your kitchen counter as it does on your desk.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=aesthetic+glass+water+bottle+with+lid"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="kitchen">
+          <div class="product-img" style="background: #2d4a3e">
+            <span class="icon">🍵</span><span class="price-tag">$20–$40</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Kitchen</p>
+            <h3 class="product-name">Ceramic Canister Set</h3>
+            <p class="product-desc">
+              Store coffee, tea, or snacks in style. Clean, minimalist ceramic
+              canisters that turn your counter into a design moment.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=aesthetic+ceramic+canister+set+kitchen"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <!-- BATHROOM × 3 -->
+        <div class="product-card" data-cat="bathroom">
+          <div class="product-img" style="background: #2d4a3e">
+            <span class="icon">🛁</span><span class="price-tag">$18–$35</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Bathroom</p>
+            <h3 class="product-name">Bamboo Shelf Organizer</h3>
+            <p class="product-desc">
+              Turns your bathroom counter into a spa moment. Natural bamboo
+              finish works with minimalist, boho, and neutral aesthetics.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=bamboo+bathroom+shelf+organizer+counter"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="bathroom">
+          <div class="product-img" style="background: #3d5c50">
+            <span class="icon">✨</span><span class="price-tag">$20–$45</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Bathroom</p>
+            <h3 class="product-name">Selenite Crystal Lamp</h3>
+            <p class="product-desc">
+              An ethereal, soft glow for your vanity or shelf. Wellness and
+              aesthetics in one — looks like something from a boutique spa.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=selenite+crystal+lamp+glow"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="bathroom">
+          <div class="product-img" style="background: #556b5f">
+            <span class="icon">🌸</span><span class="price-tag">$12–$28</span>
+          </div>
+          <div class="product-body">
+            <p class="product-category">Bathroom</p>
+            <h3 class="product-name">Aesthetic Soap Dispenser Set</h3>
+            <p class="product-desc">
+              Matching pump dispensers in neutral tones that make your sink area
+              look polished and put-together. Under $28 for the set.
+            </p>
+            <a
+              href="https://www.amazon.com/s?k=aesthetic+soap+dispenser+set+bathroom+neutral"
+              class="btn-amazon"
+              target="_blank"
+              rel="noopener"
+              >View on Amazon</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BANNER -->
+    <div class="trust-banner">
+      <div class="trust-item">
+        <div class="trust-icon">🔍</div>
+        <h3 class="trust-title">Hand-Picked Only</h3>
+        <p class="trust-desc">
+          Every item is personally reviewed for design, customer ratings, and
+          value before it makes the cut.
+        </p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">💸</div>
+        <h3 class="trust-title">Budget-Friendly</h3>
+        <p class="trust-desc">
+          Most picks are under $50. Beautiful spaces don't require big budgets —
+          just knowing what to look for.
+        </p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">📦</div>
+        <h3 class="trust-title">Amazon Delivered</h3>
+        <p class="trust-desc">
+          Every product links directly to Amazon — fast shipping, easy returns,
+          and a platform you already trust.
+        </p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-text">Aesthetic Home Finds</div>
+          <p>
+            A curated home décor resource updated weekly. Every pick is chosen
+            for aesthetics, quality, and value — so you can build a space you
+            love without the overwhelm.
+          </p>
+          <div class="footer-social">
+            <a
+              href="https://www.pinterest.com/amaina0338/"
+              target="_blank"
+              rel="noopener"
+              class="social-btn"
+              >📌 Pinterest</a
+            >
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#picks">All Picks</a></li>
+            <li>
+              <a
+                href="#"
+                onclick="
+                  filterAndScroll('bedroom');
+                  return false;
+                "
+                >Bedroom</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="
+                  filterAndScroll('desk');
+                  return false;
+                "
+                >Desk & Study</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="
+                  filterAndScroll('living');
+                  return false;
+                "
+                >Living Room</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="
+                  filterAndScroll('kitchen');
+                  return false;
+                "
+                >Kitchen</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                onclick="
+                  filterAndScroll('bathroom');
+                  return false;
+                "
+                >Bathroom</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Info</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li>
+              <a
+                href="https://www.pinterest.com/amaina0338/"
+                target="_blank"
+                rel="noopener"
+                >Pinterest</a
+              >
+            </li>
+            <li><a href="#picks">Shop All</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <p style="margin-bottom: 12px">
+            Have a product suggestion, collaboration idea, or question? Reach
+            out anytime.
+          </p>
+          <a href="mailto:hello@aesthetichomefinds.com" class="email-link"
+            >hello@aesthetichomefinds.com</a
+          >
+          <p
+            style="
+              margin-top: 16px;
+              font-size: 0.76rem;
+              color: rgba(250, 250, 246, 0.25);
+            "
+          >
+            New finds dropped weekly.<br />Follow on Pinterest for daily inspo.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="disclaimer">
+          <strong style="color: rgba(250, 250, 246, 0.38)"
+            >Affiliate Disclosure:</strong
+          >
+          As an Amazon Associate I earn from qualifying purchases. All product
+          links on this site are affiliate links — at no extra cost to you, I
+          may earn a small commission when you purchase through them. This helps
+          keep the site free and the finds coming.
+        </p>
+        <p class="footer-copy">© 2026 Aesthetic Home Finds</p>
+      </div>
+    </footer>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
